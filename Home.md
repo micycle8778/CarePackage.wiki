@@ -30,3 +30,26 @@ This function saves data to a file. Perfect for saving variables for a game or o
 `file` is the file you want to load
 
 Loads data line by line. Returns a list of your variables as strings.
+
+## CarePackage.menu(choices, message="What is your choice? ")
+`choices` is the options the user will see
+
+Make sure `choices` is a list!
+
+`message` is the message the user will see under the list!
+
+Make sure `message` is a string!
+
+Perfect for making menus!
+
+Example:
+
+`CarePackage.menu(["Say Hello", 'Wave", "Ignore"], message="A stranger suddenly appears!")`
+
+1. Say Hello
+
+2. Wave
+
+3. Ignore
+
+A stranger suddenly appears!
