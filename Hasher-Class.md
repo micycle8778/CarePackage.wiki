@@ -12,7 +12,7 @@ Good for hashing files and strings. If you want to hash a file, read the file in
 
 Returns a dictionary.
 
-`{"md5":hashlib.md5(bytes(data, "UTF-8")).hexdigest(), "sha1":hashlib.sha1(bytes(data, "UTF-8")).hexdigest(), "sha256":hashlib.sha256(bytes(data, "UTF-8")).hexdigest(), "sha512":hashlib.sha512(bytes(data, "UTF-8")).hexdigest()}`
+`return {"md5":hashlib.md5(bytes(data, "UTF-8")).hexdigest(), "sha1":hashlib.sha1(bytes(data, "UTF-8")).hexdigest(), "sha256":hashlib.sha256(bytes(data, "UTF-8")).hexdigest(), "sha512":hashlib.sha512(bytes(data, "UTF-8")).hexdigest()}`
 
 ## CarePackage.hasher.printout(data)
 
