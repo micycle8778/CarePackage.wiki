@@ -6,7 +6,7 @@ This class is about hashing. You might notice that some of the names are trying 
 
 `data` is the data you want to hash. Make sure it's a string
 
-Good for hashing files and strings. If you want to hash a file, read the file into the data e.g.
+Good for hashing files and strings. If you want to hash a file, read the file into the variable e.g.
 
 `CarePackage.hasher.hashing(file.read())`
 
@@ -20,4 +20,4 @@ Same as `hasher.hashing`, just prints out the data for you. Doesn't return a dic
 
 # Password
 
-For `CarePackage.hasher.password`, go [here]().
+For `CarePackage.hasher.password`, go [here](https://github.com/RainbowAsteroids/CarePackage/wiki/Password-Sub-Class).
