@@ -4,16 +4,12 @@ All of these functions aren't in a class.
 
 `CarePackage.[FUNCTION]()`
 
-## CarePackage.rainbow(text, nl=True, bold=True)
-**This function requires click to be installed**
-
+## CarePackage.rainbow(text, bold=True)
 `text` must be a string
-
-`nl` is if the string will display the next printed text on a new line
 
 `bold` is if the printed string will be bold. Looks better bold tbh.
 
-Prints desired test in random colors
+Returns desired text in random colors
 
 ## CarePackage.addData(adding, file="save", append=True)
 `adding` is the text or list you want to add to a file.
@@ -55,3 +51,25 @@ Example:
     3. Ignore
 
     A stranger suddenly appears!
+
+##CarePackage.style(text, bold=False, fg)
+
+`text` is the string that will be styled
+
+`bold` is a bool that determines if the returned string is bold
+
+`fg` is the color of the text
+
+Accepted `fg` values: red, pink, yellow, blue, green, grey
+
+You can add your own colors by inputting this line: `CarePackage.color["COLORNAME"] = "ASCI ESCAPE CODE"` This also works with bg escape codes.
+
+Returns a styled string
+
+##CarePackage.cmd(pipe=False, command)
+
+`pipe` is a bool. If set to `True`, it will return the output of the command. Otherwise, it will run the command.
+
+`command` is a string that is the command... Self explanatory.
+
+Runs a command.
