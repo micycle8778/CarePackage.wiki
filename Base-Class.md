@@ -52,7 +52,7 @@ Example:
 
     A stranger suddenly appears!
 
-##CarePackage.style(text, bold=False, fg)
+## CarePackage.style(text, bold=False, fg)
 
 `text` is the string that will be styled
 
@@ -66,7 +66,7 @@ You can add your own colors by inputting this line: `CarePackage.color["COLORNAM
 
 Returns a styled string
 
-##CarePackage.cmd(pipe=False, command)
+## CarePackage.cmd(pipe=False, command)
 
 `pipe` is a bool. If set to `True`, it will return the output of the command. Otherwise, it will run the command.
 
